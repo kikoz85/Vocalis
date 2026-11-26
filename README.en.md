@@ -44,7 +44,7 @@ The priorities are **speed and reliability**: fast startup, glitch-free audio an
 
 **From the stores** (with automatic updates from the store):
 
-- **Mac App Store** *(under review by Apple)*: macOS 10.15+, Apple Silicon and Intel.
+- [**Mac App Store**](https://apps.apple.com/app/vocalis-karaoke/id6829082041): macOS 10.15+, Apple Silicon and Intel, reviewed by Apple.
 - [**Microsoft Store**](https://apps.microsoft.com/detail/9NMDNJ6SNF20): Windows 10/11, x64 and ARM64, signed by Microsoft.
 - [**Snap Store**](https://snapcraft.io/vocalis-karaoke): Linux x64 and ARM64 (Ubuntu and other distributions with snap): `sudo snap install vocalis-karaoke`. For MIDI ports: `sudo snap connect vocalis-karaoke:alsa`.
 - **Google Play** *(closed testing)*: Android 8.0+, phones and tablets, including desktop mode (Samsung DeX).
