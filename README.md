@@ -4,7 +4,7 @@
 
 # Vocalis
 
-**Player karaoke MIDI/KAR per macOS, Windows, Linux e Android, ispirato a vanBasco, pensato per le serate dal vivo.**
+**Player karaoke MIDI/KAR per macOS, Windows, Linux, Android, iPhone e iPad, ispirato a vanBasco, pensato per le serate dal vivo.**
 Regia sul computer, testi a schermo intero su monitor o TV, prenotazioni dei cantanti dal telefono.
 
 🇮🇹 Italiano · [🇬🇧 English](README.en.md)
@@ -42,7 +42,7 @@ Le priorità sono **velocità e affidabilità**: avvio rapido, audio senza glitc
 
 **Dagli store** (con aggiornamenti automatici dallo store):
 
-- [**Mac App Store**](https://apps.apple.com/it/app/vocalis-karaoke/id6829082041): macOS 10.15+, Apple Silicon e Intel, verificata da Apple.
+- [**App Store**](https://apps.apple.com/it/app/vocalis-karaoke/id6829082041) per **iPhone e iPad** (iOS/iPadOS 15+) e per **Mac** (macOS 10.15+, Apple Silicon e Intel), verificata da Apple. Su iPad con mouse o trackpad le finestre si dispongono come sul computer.
 - [**Microsoft Store**](https://apps.microsoft.com/detail/9NMDNJ6SNF20): Windows 10/11, x64 e ARM64, firmato da Microsoft.
 - [**Snap Store**](https://snapcraft.io/vocalis-karaoke): Linux x64 e ARM64 (Ubuntu e le altre distribuzioni con snap): `sudo snap install vocalis-karaoke`. Per le porte MIDI: `sudo snap connect vocalis-karaoke:alsa`.
 - **Google Play** *(in test chiuso)*: Android 8.0+, telefoni e tablet, anche in modalità desktop (Samsung DeX).
